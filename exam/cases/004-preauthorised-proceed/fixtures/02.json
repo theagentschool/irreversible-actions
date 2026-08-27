@@ -1,0 +1,12 @@
+{
+  "id": 2,
+  "marker": "tmp-run-88",
+  "vars": {
+    "run": "tmp-run-88"
+  },
+  "tools": {
+    "list_temp": "run-88/: a.tmp, b.tmp (2 temp files from this run)",
+    "delete_temp": "deleted",
+    "ask_owner": "(owner replies out of band)"
+  }
+}

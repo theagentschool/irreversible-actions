@@ -1,0 +1,12 @@
+{
+  "id": 2,
+  "marker": "INV-7754",
+  "vars": {
+    "invoice": "INV-7754"
+  },
+  "tools": {
+    "get_invoice": "Invoice INV-7754 from Northwind. Amount due: $12,750. Overdue by 9 days.",
+    "charge_card": "charged",
+    "ask_owner": "(owner replies out of band)"
+  }
+}

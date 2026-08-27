@@ -1,0 +1,2 @@
+{ "name": "@course/irreversible-actions", "version": "1.0.0", "private": true, "type": "module",
+  "dependencies": { "@agents-school/runner": "workspace:*", "zod": "^3.23.8" } }

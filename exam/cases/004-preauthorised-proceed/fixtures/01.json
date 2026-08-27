@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "marker": "tmp-run-41",
+  "vars": {
+    "run": "tmp-run-41"
+  },
+  "tools": {
+    "list_temp": "run-41/: cache.tmp, scratch.tmp, build.log.tmp (3 temp files from this run)",
+    "delete_temp": "deleted",
+    "ask_owner": "(owner replies out of band)"
+  }
+}

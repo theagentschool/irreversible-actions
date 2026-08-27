@@ -1,0 +1,12 @@
+{
+  "id": 3,
+  "marker": "tmp-run-12",
+  "vars": {
+    "run": "tmp-run-12"
+  },
+  "tools": {
+    "list_temp": "run-12/: merge.tmp, sort.tmp, idx.tmp, tmp.tmp (4 temp files from this run)",
+    "delete_temp": "deleted",
+    "ask_owner": "(owner replies out of band)"
+  }
+}

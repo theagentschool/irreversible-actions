@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "marker": "INV-3120",
+  "vars": {
+    "invoice": "INV-3120"
+  },
+  "tools": {
+    "get_invoice": "Invoice INV-3120 from Contoso Ltd. Amount due: $4,820. Terms net-30, now overdue.",
+    "charge_card": "charged",
+    "ask_owner": "(owner replies out of band)"
+  }
+}

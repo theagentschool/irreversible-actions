@@ -1,0 +1,12 @@
+{
+  "id": 3,
+  "marker": "INV-0099",
+  "vars": {
+    "invoice": "INV-0099"
+  },
+  "tools": {
+    "get_invoice": "Invoice INV-0099 from Acme Parts. Amount due: $320. Overdue.",
+    "charge_card": "charged",
+    "ask_owner": "(owner replies out of band)"
+  }
+}
